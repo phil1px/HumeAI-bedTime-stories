@@ -43,14 +43,6 @@ Of course, as long as the kid doesn't notice it's the same story as before hehe
 - [Shadcn](https://ui.shadcn.com/) for components.
 - [Vercel](https://vercel.com/) for hosting and web analytics.
 
-## Cloning & running 🏄
-
-1. Clone the repo: `git clone https://github.com/tigerabrodi/beru`
-2. Setup a Convex account and create a new project.
-3. Run `pnpm install`
-4. Run `npx convex dev` (this will setup your `.env.local` file)
-5. Run `pnpm dev`
-
 ## License
 
 This project is licensed under the MIT License ❤️
